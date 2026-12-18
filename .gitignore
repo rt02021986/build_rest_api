@@ -1,0 +1,30 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Dependencies & Build outputs
+node_modules/
+dist/
+build/
+*.egg-info/
+
+# Environment & Secret keys
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs (keep specific file)
+*.log
+!setup.log
