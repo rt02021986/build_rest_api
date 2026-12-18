@@ -36,3 +36,4 @@ at `/docs`; the health endpoint is `/health`.
 ```sh
 pytest
 ```
+# build_rest_api
